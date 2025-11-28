@@ -1,0 +1,34 @@
+
+body {
+    margin: 0;
+    padding: 16px;
+    background-color: violet; /* колір фону згідно з таблицею 1.1 */
+    color: white;             /* колір тексту згідно з таблицею 1.1 */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Вирівнювання заголовків по центру */
+h1,
+h2 {
+    text-align: center;
+}
+
+/* Оформлення посилань: шоколадний колір згідно з варіантом 8 */
+a {
+    color: chocolate;
+    text-decoration: underline;
+}
+
+/* Легке відступлення для терміна та опису класифікатора */
+dl {
+    margin-top: 24px;
+}
+
+dt {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+dd {
+    margin-left: 24px;
+}

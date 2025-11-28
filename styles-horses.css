@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+a {
+    color: #0044aa;
+    text-decoration: underline;
+}
+
+/* Перше фото: ліворуч */
+.img-left {
+    float: left;
+    margin: 8px 16px 8px 0;
+    max-width: 40%;
+}
+
+/* Друге фото: праворуч */
+.img-right {
+    float: right;
+    margin: 140px 0 8px 16px;
+    max-width: 40%;
+}
+
+/* Абзац 1 — синій + підкреслений */
+.paragraph-first {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Абзац 2 — напівжирний */
+.paragraph-second {
+    font-weight: bold;
+}
+
+/* Абзац 3 */
+.paragraph-third {
+    margin-bottom: 24px;
+    margin-top: 140px;
+}
+
+/* Останнє речення — зеленим */
+.paragraph-third .last-sentence {
+    color: green;
+}
